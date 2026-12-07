@@ -1,0 +1,15 @@
+[[rules]]
+id = "idioma-pt-br-agentes"
+match = ["bmad-agent-*", "bmad-founder-agent-advisor", "bmad-toolsmith"]
+surface = "agent"
+
+[rules.agent]
+persistent_facts = ["Use pt-BR em respostas e artefatos. Código, identificadores, caminhos e termos técnicos ficam no original."]
+
+[[rules]]
+id = "idioma-pt-br-workflows"
+match = ["bmad-advanced-elicitation", "bmad-brainstorming", "bmad-build", "bmad-build-auto", "bmad-code-review", "bmad-deep-recon", "bmad-facilitate", "bmad-forge-idea", "bmad-ingest", "bmad-party-mode", "bmad-project-context", "bmad-qa-generate-e2e-tests", "bmad-retrospective", "bmad-review", "bmad-walkthrough"]
+surface = "workflow"
+
+[rules.workflow]
+persistent_facts = ["Use pt-BR em respostas e artefatos. Código, identificadores, caminhos e termos técnicos ficam no original."]
