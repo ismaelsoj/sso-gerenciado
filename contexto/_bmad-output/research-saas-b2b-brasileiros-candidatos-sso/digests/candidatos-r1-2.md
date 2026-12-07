@@ -1,0 +1,56 @@
+# Digest — Candidatas SaaS B2B brasileiras (finanças, RH, horizontais) — rodadas 1–2
+
+Data de acesso de todas as fontes: 2026-12-06. Orçamento usado: 15 chamadas de pesquisa (11 buscas/leituras efetivas). Fontes lidas na íntegra (WebFetch): 4. As demais evidências vêm de títulos e trechos de resultados de busca, sem abrir a página; por isso a confiança delas é menor.
+
+Observação de método: buscas genéricas ("SSO SAML plano enterprise RH", "login único Azure AD central de ajuda", "SSO SAML plataforma brasileira CRM") devolveram só fornecedores estrangeiros (Replit, Miro, Zendesk, Pipedrive, Notion etc.). Funcionou bem buscar "SSO SAML single sign-on" **restrito a uma lista de domínios de SaaS brasileiros**. Essa lista veio de hipóteses minhas, não de uma fonte, o que enviesa a amostra para empresas que eu já conhecia.
+
+Ponto de interpretação para a decisão: todas as candidatas abaixo **já oferecem SSO**. Isso confirma que clientes corporativos pedem SSO no Brasil e que essas empresas mantêm hoje uma implementação própria ou comprada. Se essa implementação é interna, Auth0, Keycloak ou outra, **não foi verificado**. É a pergunta central para as entrevistas.
+
+## Candidatas
+
+| Empresa | Setor | O que vende / para quem | Porte (se publicado, com fonte) | Sinal público | URL da evidência | Data de acesso | Confiança |
+|---|---|---|---|---|---|---|---|
+| Octadesk | Horizontal (atendimento/helpdesk) | Plataforma de atendimento ao cliente para empresas | Não verificado nesta rodada | Central de ajuda: SSO só no "Plano Enterprise (personalizados)", via OpenID e SAML; Google e Azure (Microsoft) documentados; Okta citado | https://help.octadesk.com/a/como-ativo-e-configuro-a-autenticacao-unica-sso-para-fazer-login | 2026-12-06 | alta (página lida; atualizada em 28/10/2025) |
+| Projuris (Projuris Empresas) | Horizontal (jurídico corporativo/compliance) | Software de gestão jurídica para departamentos jurídicos de empresas | Não verificado | Central de ajuda: SSO via OAuth (Google, Microsoft, Okta, Outro) ou SAML (upload de XML); recurso contratado à parte, ativado em ~5 dias úteis | https://centraldeajuda.projuris.com.br/space/PE/528142/Acesso+via+SSO+no+Projuris+Empresas | 2026-12-06 | alta (página lida; sem data) |
+| Clicksign | Horizontal (assinatura eletrônica) | Assinatura eletrônica para empresas; planos Start, Plus, Automação e Avançado | Não verificado | Página de planos lista "Single Sign On (SSO)" em Funcionalidades Administrativas (o plano não ficou visível); artigo de ajuda "como habilitar SSO"; doc para devs sobre SAML 2.0 e "Renovação do Certificado SAML" | https://www.clicksign.com/planos ; https://ajuda.clicksign.com/article/868-como-habilitar-sso ; https://developers.clicksign.com/docs/renova%C3%A7%C3%A3o-do-certificado-saml | 2026-12-06 | alta para "tem SSO" (planos lidos; ajuda e docs vistos só nos resultados); baixa para o plano |
+| ZapSign | Horizontal (assinatura eletrônica) | Assinatura eletrônica | Não verificado | Central de ajuda: "SSO Implementation in Azure (Microsoft)" e "How does SSO benefit you with ZapSign?" (asserção SAML assinada) | https://clients.zapsign.com.br/en/help/sso-implementation-in-azure-microsoft ; https://clients.zapsign.com.br/en/help/how-does-sso-benefit-you-with-zapsign | 2026-12-06 | média (só resultado de busca) |
+| D4Sign | Horizontal (assinatura eletrônica) | Assinatura eletrônica | Não verificado | Central de ajuda: "Criando Aplicativo SSO no Okta"; post de blog sobre SSO | https://ajuda.d4sign.com.br/criando-aplicativo-sso-no-okta ; https://d4sign.com.br/blog/sso | 2026-12-06 | média (só resultado de busca) |
+| Pipefy | Horizontal (workflow/BPM) | Automação de processos para empresas; planos Starter, Business e Enterprise | Não verificado. A frase "empresas de 11 a 200 funcionários" na página se refere ao **cliente-alvo** de uma oferta, não ao porte da Pipefy | Página de preços: "Single Sign-On" só no plano Enterprise | https://www.pipefy.com/pt-br/pricing/ | 2026-12-06 | alta para o sinal; o porte pode passar do perfil (crença não verificada) |
+| Blip (produto STILINGUE) | Horizontal (atendimento conversacional / social listening) | Plataforma conversacional e de monitoramento para empresas | Não verificado | Central de ajuda: artigo "SSO - STILINGUE" (configuração SAML: Entity ID, ACS URL, metadata) | https://help.blip.ai/hc/en-us/articles/18560601486103-SSO-STILINGUE | 2026-12-06 | média para o sinal; provavelmente grande demais (crença não verificada) |
+
+Nenhuma candidata confirmada nos verticais **finanças** (fintech B2B, ERP, contabilidade, cobrança) e **RH** (folha, ponto, benefícios, recrutamento). Veja "Procurado e não encontrado".
+
+## Afirmações
+
+- {claim: "Octadesk oferece SSO somente no Plano Enterprise (personalizados), mediante contato com CS", source: https://help.octadesk.com/a/como-ativo-e-configuro-a-autenticacao-unica-sso-para-fazer-login, publisher: Octadesk (central de ajuda), pub_date: atualizado em 28/10/2025, accessed: 2026-12-06, confidence: alta, class: pricing}
+- {claim: "O SSO do Octadesk suporta OpenID e SAML, com instruções para Google (OpenID) e Azure/Microsoft (OpenID e SAML); Okta é citado sem passo a passo", source: mesma URL acima, publisher: Octadesk, pub_date: 28/10/2025, accessed: 2026-12-06, confidence: alta, class: signal}
+- {claim: "O Projuris Empresas oferece SSO via OAuth (Google, Microsoft, Okta, Outro) e SAML (XML); o recurso é contratado à parte, ativado pelo Gerente de Relacionamento em média em 5 dias úteis", source: https://centraldeajuda.projuris.com.br/space/PE/528142/Acesso+via+SSO+no+Projuris+Empresas, publisher: Projuris (central de ajuda), pub_date: não informado, accessed: 2026-12-06, confidence: alta, class: signal}
+- {claim: "A ativação manual em ~5 dias úteis sugere um processo de onboarding de SSO operado à mão (inferência minha)", source: mesma URL acima, publisher: Projuris, pub_date: não informado, accessed: 2026-12-06, confidence: baixa (inferência), class: signal}
+- {claim: "A página de planos da Clicksign lista 'Single Sign On (SSO)' entre as Funcionalidades Administrativas; o plano Avançado tem preço sob consulta, 500+ documentos/mês, usuários ilimitados e 'API completa e White Label'", source: https://www.clicksign.com/planos, publisher: Clicksign, pub_date: não informado, accessed: 2026-12-06, confidence: alta para a existência do item, baixa para o plano que o inclui, class: pricing}
+- {claim: "A Clicksign tem artigo de ajuda sobre como habilitar SSO (política de login por domínio de e-mail) e documentação para devs sobre renovação do certificado SAML", source: https://ajuda.clicksign.com/article/868-como-habilitar-sso ; https://developers.clicksign.com/docs/renova%C3%A7%C3%A3o-do-certificado-saml, publisher: Clicksign, pub_date: não informado, accessed: 2026-12-06, confidence: média (só resultado de busca), class: signal}
+- {claim: "A ZapSign documenta SSO com Azure (Microsoft) e descreve login via asserção SAML assinada", source: https://clients.zapsign.com.br/en/help/sso-implementation-in-azure-microsoft ; https://clients.zapsign.com.br/en/help/how-does-sso-benefit-you-with-zapsign, publisher: ZapSign, pub_date: não informado, accessed: 2026-12-06, confidence: média (só resultado de busca), class: signal}
+- {claim: "A D4Sign documenta a criação de aplicativo SSO no Okta", source: https://ajuda.d4sign.com.br/criando-aplicativo-sso-no-okta, publisher: D4Sign, pub_date: não informado, accessed: 2026-12-06, confidence: média (só resultado de busca), class: signal}
+- {claim: "A Pipefy inclui 'Single Sign-On' apenas no plano Enterprise; o plano Business inclui API e controle de acesso, mas não SSO", source: https://www.pipefy.com/pt-br/pricing/, publisher: Pipefy, pub_date: não informado, accessed: 2026-12-06, confidence: alta, class: pricing}
+- {claim: "A Blip tem documentação de SSO SAML para o produto STILINGUE", source: https://help.blip.ai/hc/en-us/articles/18560601486103-SSO-STILINGUE, publisher: Blip, pub_date: não informado, accessed: 2026-12-06, confidence: média (só resultado de busca), class: signal}
+
+## Pistas
+
+- **Perguntas para as entrevistas (Octadesk, Projuris, Clicksign, ZapSign, D4Sign):** o SSO é próprio, Auth0/WorkOS ou Keycloak? Quanto custa manter (o prazo de 5 dias úteis da Projuris e a documentação de renovação de certificado SAML da Clicksign apontam para operação manual)? Elas atendem M2M (client credentials) na API pública?
+- **Assinatura eletrônica é um cluster denso:** as três brasileiras pesquisadas (Clicksign, ZapSign, D4Sign) têm SSO documentado. Vale checar outras do segmento por nome.
+- **Porte não verificado para nenhuma candidata.** Próximo passo: páginas "sobre", LinkedIn da empresa ou notícias (rodada 3). Crenças não verificadas a confirmar: Octadesk faz parte do grupo Locaweb; Projuris pertence a um grupo maior (Softplan?); D4Sign foi adquirida (por quem?); Blip e Pipefy podem ter mais de 200 funcionários. Qualquer uma dessas pode tirar a empresa do perfil "sem time de identidade próprio".
+- **Grupo IOB** (SaaS B2B contábil/fiscal) apareceu com uma vaga de "Senior IAM Analyst": https://www.remoterocketship.com/company/grupo-iob-br/jobs/senior-iam-analyst-worldwide-remote/ (só resultado de busca; a vaga não foi aberta e a menção a Keycloak não foi confirmada). É provavelmente grande demais, mas é o único sinal ligado ao vertical contábil.
+- **Domínios da lista restrita sem nenhum resultado de SSO:** Agendor, PipeRun, Artia, Runrun.it, Movidesk, Nibo, Asaas, iugu, Vindi, Flash, Caju, Pontotel, Leadster, idwall, Neoway, Ploomes, Mereo, Kobana, Granatum, Dootax, Sults, Jestor, Certisign, Convenia. Isso **não prova ausência**: o índice de busca é limitado. Para fintechs/cobrança (Asaas, iugu, Vindi, Kobana), o sinal certo é OAuth client credentials na documentação da API, que não foi buscado diretamente.
+- **Qulture.Rocks (RH/desempenho):** o domínio bloqueia o crawler (erro na busca restrita), então não deu para verificar. Abrir manualmente.
+- **Runrun.it:** a URL de planos que testei (/pt-BR/planos) deu 404. Achar a URL correta.
+
+## Procurado e não encontrado
+
+- "SSO SAML plano enterprise software RH": só fornecedores estrangeiros (Replit, Miro, Notion, Smartsheet, Workday) e Red Hat. Nenhuma empresa brasileira de RH.
+- "login único Azure AD central de ajuda": só Microsoft e fornecedores globais.
+- "SSO SAML plataforma brasileira CRM atendimento": só Zendesk, Pipedrive, Zoho e respond.io (nenhum brasileiro).
+- "Qulture.Rocks SSO SAML": nada sobre a Qulture.Rocks (resultados de Culture Amp e CultureHQ).
+- "Clicksign SSO login empresas": nada direto (resolvido depois pela busca restrita a domínios).
+- "Runrun.it single sign-on SAML": só resultados do Runn (runn.io, empresa diferente).
+- "vaga Keycloak desenvolvedor SaaS B2B": nenhuma vaga de SaaS B2B brasileira de porte-alvo mencionando Keycloak. Apareceram vagas genéricas (Indeed, Lever/Jobgether, IBM, Applaudo) e a pista do Grupo IOB acima.
+- Nenhuma evidência encontrada de: menção pública a Auth0, Clerk, Cognito ou Keycloak por SaaS brasileira do perfil; sinal de RH (folha, ponto, benefícios, recrutamento); sinal de finanças (ERP, contabilidade, cobrança, fintech B2B) com OAuth client credentials.
+- Porte (número de funcionários): nenhum dado publicado foi coletado nesta rodada para qualquer candidata.

@@ -4,7 +4,7 @@ match = ["bmad-agent-*", "bmad-founder-agent-advisor", "bmad-toolsmith"]
 surface = "agent"
 
 [rules.agent]
-persistent_facts = ["Use pt-BR em respostas e artefatos. Código, identificadores, caminhos e termos técnicos ficam no original."]
+persistent_facts = ["Use pt-BR em respostas e artefatos, inclusive títulos de seção e de documento. Código, identificadores, caminhos e termos técnicos ficam no original."]
 
 [[rules]]
 id = "idioma-pt-br-workflows"
@@ -12,4 +12,4 @@ match = ["bmad-advanced-elicitation", "bmad-brainstorming", "bmad-build", "bmad-
 surface = "workflow"
 
 [rules.workflow]
-persistent_facts = ["Use pt-BR em respostas e artefatos. Código, identificadores, caminhos e termos técnicos ficam no original."]
+persistent_facts = ["Use pt-BR em respostas e artefatos, inclusive títulos de seção e de documento. Código, identificadores, caminhos e termos técnicos ficam no original."]
